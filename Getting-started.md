@@ -1,5 +1,7 @@
 ## if you already have your clean home menu files
-- Continue with [Injecting a theme] here
+![Image](https://raw.githubusercontent.com/suchmememanyskill/SwitchAutoThemeGuide/master/RequiredFiles.png)
+- Continue with [Injecting a theme with the windows tool] here
+- If you don't have windows or you want to use the web version, you can do so [here].
 
 
 
