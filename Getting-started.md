@@ -6,4 +6,4 @@
 
 
 ## if you don't have your clean home menu files:
-- Follow [Getting your Qlaunch] here
+- Follow [Getting your Qlaunch](https://github.com/suchmememanyskill/SwitchThemeGuide/wiki/Getting-your-Qlaunch) here
