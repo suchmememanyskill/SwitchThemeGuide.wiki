@@ -1,0 +1,27 @@
+First, inject the following items in the auto theme section of [exelix's site](https://exelix11.github.io/SwitchThemeInjector/)
+### On 5.x
+- Residentmenu.szs
+- Entrance.szs
+
+### On 6.x
+- Residentmenu.szs
+- Entrance.szs
+- Set.szs
+- Flaunch.szs
+- Notification.szs
+
+After you've uploaded all of these files, you can start injecting stuff. Go over to the [Qcean discord](https://discord.gg/gnYpGjk) to upload some images for use with the auto injector
+
+Make sure that your images are in 720P (so 1280x720) and are either in .png or .jpg or .dds format. After you've collected your images, you should grab your .dds link, shown below
+![Image1](https://raw.githubusercontent.com/suchmememanyskill/SwitchThemeGuide/master/UploadImage.png)
+
+After getting your .dds link for your homescreen, go to https://exelix11.github.io/SwitchThemeInjector/autotheme.html 
+
+![Image2](https://raw.githubusercontent.com/suchmememanyskill/SwitchThemeGuide/master/SwitchThemeInjector.png)
+1. Select which thing you want to modify, for this example we're using the home screen
+2. Paste your .dds link in here
+3. (optional but really nice) Use a custom layout, For this example we're using mine, make sure it's a home screen layout if you select a layout
+4. When you're done, click "Generate link". A link will pop up. Click this link, and a new Residentmenu.szs will be downloaded. This file will be injected with the .dds and layout of your choosing
+
+We can also modify the lock screen this way, get yourself another .dds for your lockscreen, but instead of selecting "Home screen" at step 1, you need to select "Lock screen". At step 3, instead of selecting a homescreen layout, you can select a lockscreen layout, like mine, called **layouts/SuchLk.json**
+
