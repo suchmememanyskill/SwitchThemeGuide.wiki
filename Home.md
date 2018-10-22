@@ -1,4 +1,4 @@
-## Welcome to the Switch Auto-Theme Guide!
+## Welcome to the Switch Theme Guide!
 
 So you see these cool people with switch theme backgrounds and layouts, and if you want this as well, this guide is for you
 
