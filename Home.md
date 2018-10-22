@@ -6,4 +6,4 @@ This guide will focus on using the web autothemer from exelix using legit files
 
 Continue to [Getting started](https://github.com/suchmememanyskill/SwitchAutoThemeGuide/wiki/Getting-started) to get started with theme injecting!
 
-This guide has been made by Such Meme, Many Skill and the tools used in this guide are made by @exelix11
+This guide has been made by Such Meme, Many Skill and the tools used in this guide are made by exelix11
