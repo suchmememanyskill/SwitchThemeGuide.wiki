@@ -1,14 +1,14 @@
 First, inject the following items in the auto theme section of [exelix's site](https://exelix11.github.io/SwitchThemeInjector/)
 ### On 4.1 and 5.x
-- Residentmenu.szs
+- ResidentMenu.szs
 - Entrance.szs
 - Common.szs (Common.szs is possible to inject, but it's easier to work with a residentmenu)
 
 ### On 6.x
-- Residentmenu.szs
+- ResidentMenu.szs
 - Entrance.szs
 - Set.szs
-- Flaunch.szs
+- FLaunch.szs
 - Notification.szs
 
 After you've uploaded all of these files, you can start injecting stuff. Go over to the [Qcean discord](https://discord.gg/gnYpGjk) to upload some images for use with the auto injector in the #autotheme-releases channel
