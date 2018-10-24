@@ -1,5 +1,5 @@
 First, inject the following items in the auto theme section of [exelix's site](https://exelix11.github.io/SwitchThemeInjector/)
-### On 5.x
+### On 4.1 and 5.x
 - Residentmenu.szs
 - Entrance.szs
 - Common.szs (Common.szs is possible to inject, but it's easier to work with a residentmenu)
