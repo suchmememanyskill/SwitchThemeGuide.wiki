@@ -10,7 +10,7 @@ First, inject the following items in the auto theme section of [exelix's site](h
 - Flaunch.szs
 - Notification.szs
 
-After you've uploaded all of these files, you can start injecting stuff. Go over to the [Qcean discord](https://discord.gg/gnYpGjk) to upload some images for use with the auto injector
+After you've uploaded all of these files, you can start injecting stuff. Go over to the [Qcean discord](https://discord.gg/gnYpGjk) to upload some images for use with the auto injector in the #autotheme-releases channel
 
 Make sure that your images are in 720P (so 1280x720) and are either in .png or .jpg or .dds format. After you've collected your images, you should grab your .dds link, shown below
 ![Image1](https://raw.githubusercontent.com/suchmememanyskill/SwitchThemeGuide/master/UploadImage.png)
