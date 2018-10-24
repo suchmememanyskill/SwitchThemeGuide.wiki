@@ -2,6 +2,7 @@ First, inject the following items in the auto theme section of [exelix's site](h
 ### On 5.x
 - Residentmenu.szs
 - Entrance.szs
+- Common.szs (Common.szs is possible to inject, but it's easier to work with a residentmenu)
 
 ### On 6.x
 - Residentmenu.szs
