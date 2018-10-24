@@ -25,3 +25,4 @@ After getting your .dds link for your homescreen, go to https://exelix11.github.
 
 We can also modify the lock screen this way, get yourself another .dds for your lockscreen, but instead of selecting "Home screen" at step 1, you need to select "Lock screen". At step 3, instead of selecting a homescreen layout, you can select a lockscreen layout, like mine, called **layouts/SuchLk.json**
 
+This should be the absolute basics to make a theme. You should have enough knowledge at this point to use the web-injector to its full potential, which is injecting settings and other szs files with images and possibly layouts
