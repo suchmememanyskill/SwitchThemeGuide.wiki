@@ -6,6 +6,8 @@
 
 [Web Injector Usage](https://github.com/suchmememanyskill/SwitchThemeGuide/wiki/Using-the-web-injector)
 
+[Windows Injector Usage](https://github.com/suchmememanyskill/SwitchThemeGuide/wiki/Windows-injector-usage)
+
 [Installing a custom theme](https://github.com/suchmememanyskill/SwitchThemeGuide/wiki/Installing-your-theme)
 
 -----------------
