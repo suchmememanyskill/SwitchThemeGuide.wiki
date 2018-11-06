@@ -6,6 +6,6 @@ This guide will focus on using the web autothemer from exelix using legit files.
 
 Continue to [Getting started](https://github.com/suchmememanyskill/SwitchThemeGuide/wiki/Getting-started) to get started with theme injecting!
 
-If you feel like rather making your own layout, you can use my 5.x guide [here!](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki)
+If you feel like rather making your own layout, you can use my 5.x or 6.x guide [here!](https://github.com/suchmememanyskill/SwitchLayoutGuide/wiki)
 
 ### This guide has been made by Such Meme, Many Skill and the tools used in this guide are made by exelix11
