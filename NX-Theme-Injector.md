@@ -1,7 +1,7 @@
 # Home Menu Theming
 
 ### Console keys needed!
-You need your console keys dumped for this, check out [how to dump your switch keys](keys.md) if you haven't done so already.
+You need your console keys dumped for this
 	
 ### Windows only!
 This guide requires windows apps to work.
